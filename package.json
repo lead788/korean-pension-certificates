@@ -1,0 +1,52 @@
+{
+  "name": "korean-pension-certificates",
+  "version": "1.0.0",
+  "description": "연금 증명서 통합 발급과 개인회생용 연금 증빙, 연금보험료 소득세액 공제확인서를 본인 승인으로 받는 Node.js 라이브러리 | Issue combined Korean pension certificates, insolvency evidence bundles and pension tax credit certificates with the owner's approval.",
+  "keywords": [
+    "korean",
+    "korea",
+    "pension-certificate-bundle",
+    "insolvency-documents",
+    "pension-credit",
+    "연금증명서",
+    "개인회생서류",
+    "연금소득공제",
+    "공제확인서",
+    "연금증빙",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_nps_cert_bundle?utm_source=npm&utm_medium=lib&utm_campaign=korean-pension-certificates",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-pension-certificates.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-pension-certificates/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
