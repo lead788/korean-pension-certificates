@@ -1,6 +1,6 @@
 {
   "name": "korean-pension-certificates",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "연금 증명서 통합 발급과 개인회생용 연금 증빙, 연금보험료 소득세액 공제확인서를 본인 승인으로 받는 Node.js 라이브러리 | Issue combined Korean pension certificates, insolvency evidence bundles and pension tax credit certificates with the owner's approval.",
   "keywords": [
     "korean",
