@@ -100,7 +100,7 @@ export interface RequestPensionCreditCertInput {
 	authProvider: string;
 	/** 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) */
 	telco?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 	/** 귀속연도 4자리(최근 5년) */
 	year: string;
